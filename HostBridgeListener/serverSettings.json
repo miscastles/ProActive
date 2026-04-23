@@ -1,0 +1,8 @@
+{
+  "ServerSetting": {
+    "IP": "127.0.0.1",
+    "Port": 5911,
+    "BaseUrl": "https://localhost",
+    "EndPoint": "/proactive/parse.php"
+  }
+}

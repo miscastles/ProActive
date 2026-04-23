@@ -1,0 +1,35 @@
+MERCHANT NAME TEST
+MERCHANT ADD1 TEST
+MERCHANT ADD2 TEST
+MERCHANT ADD3 TEST
+TID: 11111111            MID: 123456789123456
+TERMINAL TID: 98760001
+TERMINAL MID: 000000000098765
+FULL TESTING REPORTS
+HARDWARE DIAGNOSTICS
+No error found
+SOFTWARE DIAGNOSTICS
+QRPH LOGON:                            FAILED
+REGISTER:                                  OK
+DEBIT LOGON:                           FAILED
+TERMINAL ERROR
+1.Decline Response NOV.01,2025 23:02:23
+Response Code 88
+2.Decline Response NOV.01,2025 23:04:40
+Response Code 88
+3.Decline Response NOV.01,2025 23:07:59
+Response Code 88
+4.Decline Response NOV.01,2025 23:09:25
+Response Code 88
+5.Decline Response NOV.01,2025 23:09:47
+Response Code 89
+6.Decline Response NOV.01,2025 23:10:14
+Response Code 89
+7.Decline Response NOV.01,2025 23:10:32
+Response Code 87
+8.Decline Response NOV.01,2025 23:12:38
+Response Code 54
+TERMINAL ACTIVITY
+LAST SETTLE DATE: NA
+LAST CTMS UPDATE DATE: 251030
+MENU ID: 78

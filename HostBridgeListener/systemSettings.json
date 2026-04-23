@@ -1,0 +1,18 @@
+{
+  "SystemSetting":
+  {
+		"Description": "Host Bridge Listener (ProActive)",
+		"RestartTime": "23:55:00",
+		"AutoStart": 1,
+		"ExcludeReceipt": 1,
+			"Logging":
+			{
+			  "General": 1,
+			  "Dump": 0,
+			  "Receipt": 1,
+			  "Raw": 0,
+			  "Decode": 0,
+			  "Decrypt": 0
+			}
+  }
+}

@@ -1,0 +1,25 @@
+{
+		"DatabaseSetting":
+		{
+			"Description": "Database configuration for MySQL connection",
+			"Connection":
+			{
+				"Host": "localhost",
+				"Port": 3306,
+				"Database": "proactivedb",
+				"Username": "proactive",
+				"Password": "F9x$T2b.Vk1Qa"
+				},
+			"PoolSettings":
+			{
+				"MinPoolSize": 20,
+				"MaxPoolSize": 200,
+				"ConnectionTimeout": 600
+			},
+			"Logging": {
+				"EnableQueryLogging": false,
+				"LogSlowQueries": true,
+				"SlowQueryThresholdMs": 1000
+			}
+		}
+}

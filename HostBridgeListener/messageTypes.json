@@ -1,0 +1,31 @@
+{
+  "MessageTypes": [
+    {
+      "Name": "Software",
+      "OffsetSetting": "SoftwareOffsetSetting",
+      "Signatures": [
+        { "Type": "BytePrefix", "Value": "01" },
+        { "Type": "HexPrefix", "Value": "0000" },
+        { "Type": "AsciiContains", "Value": "SW_DEVICE" }
+      ]
+    },
+    {
+      "Name": "Hardware",
+      "OffsetSetting": "HardwareOffsetSetting",
+      "Signatures": [
+        { "Type": "BytePrefix", "Value": "03" },
+        { "Type": "HexPrefix", "Value": "0000" },
+        { "Type": "AsciiContains", "Value": "HW_DEVICE" }
+      ]
+    },
+    {
+	      "Name": "Report",
+	      "OffsetSetting": "ReportOffsetSetting",
+	      "Signatures": [
+	        { "Type": "BytePrefix", "Value": "02" },
+	        { "Type": "HexPrefix", "Value": "3456" },
+	        { "Type": "AsciiContains", "Value": "REPORT" }
+	      ]
+    }
+  ]
+}

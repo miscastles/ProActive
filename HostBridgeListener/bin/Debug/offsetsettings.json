@@ -1,0 +1,29 @@
+{
+  "SoftwareOffsetSetting": {
+    "Description": "Offsets for software messages within the socket data",
+    "Fields": {
+      "PAN": { "Offset": 36, "Length": 4 },
+      "ExpiryDate": { "Offset": 70, "Length": 4 },
+      "TID": { "Offset": 110, "Length": 16 },
+      "EncryptedBlock": { "Offset": 294, "Length": 368 }
+    }
+  },
+  "ReportOffsetSetting": {
+    "Description": "Offsets for report messages within the socket data",
+    "Fields": {
+      "PAN": { "Offset": 36, "Length": 4 },
+      "ExpiryDate": { "Offset": 70, "Length": 4 },
+      "TID": { "Offset": 110, "Length": 16 },
+      "EncryptedBlock": { "Offset": 248, "Length": 368 }
+    }
+  },
+  "HardwareOffsetSetting": {
+    "Description": "Offsets for hardware messages within the socket data",
+    "Fields": {
+      "PAN": { "Offset": 36, "Length": 4 },
+      "ExpiryDate": { "Offset": 70, "Length": 4 },
+      "TID": { "Offset": 110, "Length": 16 },
+      "EncryptedBlock": { "Offset": 294, "Length": 368 }
+    }
+  }
+}
